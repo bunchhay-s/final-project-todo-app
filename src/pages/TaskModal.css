@@ -384,3 +384,35 @@ background-color: #D499F5;
 color: var(--color-violet);
 border-color: var(--color-lilac);
 }
+
+/* resetting task modal view */
+/* Override any base .modal-backdrop / .modal rules from App.css */
+.modal-backdrop.tm-backdrop {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  margin: 0 !important;
+  padding: 1rem !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  z-index: 999 !important;
+}
+
+.modal.tm-sheet {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  transform: none !important;
+  margin: 0 auto !important;
+  width: 100% !important;
+  max-width: min(490px, calc(100vw - 2rem)) !important;
+  max-height: calc(100dvh - 2rem) !important;
+  overflow-y: auto !important;
+}
