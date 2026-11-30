@@ -89,7 +89,15 @@ export default function AppLayout({
     }
     return 'Reminders'
   }
-
+ //add sidebar opened -> unscroll body
+  useEffect(() => {
+  if (!mobileMenuOpen) return
+  const prevOverflow = document.body.style.overflow
+  document.body.style.overflow = 'hidden'
+  return () => {
+    document.body.style.overflow = prevOverflow
+  }
+}, [mobileMenuOpen])
   const smartNavItems = [
     {
       to: '/',
