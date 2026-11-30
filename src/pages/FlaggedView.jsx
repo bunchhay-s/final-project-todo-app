@@ -23,7 +23,8 @@ export default function FlaggedView({
     all: activeFocusTasks.length,
     flagged: tasks.filter((task) => !task.completed && task.flagged).length,
     high: tasks.filter((task) => !task.completed && task.priority === 'high').length,
-    medium: tasks.filter((task) => !task.completed && task.priority === 'medium').length
+    medium: tasks.filter((task) => !task.completed && task.priority === 'medium').length,
+    low: tasks.filter((task) => !task.completed && task.priority === 'low').length
   }
 
   let filtered = activeFocusTasks
@@ -34,12 +35,16 @@ export default function FlaggedView({
   } else if (segment === 'medium') {
     filtered = tasks.filter((task) => !task.completed && task.priority === 'medium')
   }
+  else if (segment === 'low') {
+    filtered = tasks.filter((task) => !task.completed && task.priority === 'low')
+  }
 
   const segmentTabs = [
     { value: 'all', label: 'All Focus', count: counts.all },
     { value: 'flagged', label: 'Flagged', count: counts.flagged },
     { value: 'high', label: 'High !!!', count: counts.high },
-    { value: 'medium', label: 'Medium !!', count: counts.medium }
+    { value: 'medium', label: 'Medium !!', count: counts.medium },
+    { value: 'low', label: 'Low !', count: counts.low }
   ]
 
   const handleCreateFlagged = () => {
@@ -52,6 +57,8 @@ export default function FlaggedView({
           ? 'high'
           : segment === 'medium'
           ? 'medium'
+          : newBlank.priority || 'none'
+          ? 'low'
           : newBlank.priority || 'none'
     })
   }

@@ -233,11 +233,11 @@ color: var(--color-aqua);
 }
 
 .today-due-chip.overdue {
-background-color: var(--color-violet);
-color: var(--color-aqua);
-padding: 0.12rem 0.55rem;
-border-radius: 9999px;
-font-weight: 700;
+  background: transparent;
+  color: #e05252;
+  padding: 0;
+  border-radius: 0;
+  font-weight: 700;
 }
 
 .today-list-chip {
@@ -366,8 +366,11 @@ background-color: #F8F4FD;
 color: var(--color-plum);
 }
 
-.light-mode .today-due-chip {
-color: var(--color-violet);
+.light-mode .today-due-chip.overdue {
+  background: transparent;
+  color: #c53030;
+  padding: 0;
+  border-radius: 0;
 }
 
 .light-mode .today-flag-btn,

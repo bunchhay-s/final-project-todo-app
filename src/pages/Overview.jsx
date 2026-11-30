@@ -182,7 +182,7 @@ export default function Overview({ searchTerm = '', openTask, listStyles = {} })
       <section className="overview-section" aria-labelledby="focus-heading">
         <div className="overview-section-header">
           <h2 id="focus-heading" className="overview-section-title">
-            Today &amp; Overdue Focus
+            All Focus
           </h2>
           <Link to="/today" className="overview-link-action">
             Open Today →
