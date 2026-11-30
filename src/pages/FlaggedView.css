@@ -223,3 +223,18 @@ color: var(--color-plum);
 .light-mode .empty-description {
 color: var(--color-violet);
 }
+ 
+/* add the flagged-view styles */
+
+/* Make Overdue date text red in FlaggedView */
+.flagged-view .task-row .tc-task-meta .tc-meta-date,
+.flagged-view .tc-meta-date {
+  color: #e05252 !important; /* Idk what amra coded but this will override for consistency */
+  font-weight: 700;
+}
+
+.light-mode .flagged-view .task-row .tc-task-meta .tc-meta-date,
+.light-mode .flagged-view .tc-meta-date {
+  color: #c53030 !important; /* same here*/
+  font-weight: 700;
+}

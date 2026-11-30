@@ -354,15 +354,19 @@ flex-wrap: wrap;
 }
 
 .due-chip {
-color: var(--color-aqua);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-aqua);
 }
 
 .due-chip.overdue {
-background-color: var(--color-violet);
-color: var(--color-aqua);
-padding: 0.12rem 0.55rem;
-border-radius: 9999px;
-font-weight: 700;
+  background: transparent;
+  color: #e05252;
+  padding: 0;
+  border-radius: 0;
 }
 
 .category-chip {
@@ -488,7 +492,12 @@ background-color: #F8F4FD;
 
 .light-mode .overview-link-action,
 .light-mode .due-chip {
-color: var(--color-violet);
+  color: #6b5b7b;
+}
+
+.light-mode .due-chip.overdue {
+  background: transparent;
+  color: #c53030;
 }
 
 .light-mode .overview-pill-count {
