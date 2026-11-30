@@ -536,3 +536,16 @@ padding: 1.25rem 1rem 2.5rem;
   font-weight: 700;
   cursor: pointer;
 }
+/* mobile backdrop & sidebar drawer */
+.sidebar-backdrop {
+  position: fixed;
+  inset: 0;
+  overscroll-behavior: none;
+  touch-action: none;
+}
+
+.app-sidebar.open {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
