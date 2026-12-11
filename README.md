@@ -2,7 +2,7 @@
 
 A responsive, multi-view task management web application inspired by Apple Reminders and styled with a custom 5-color palette (**Deep Midnight Plum**, **Royal Violet**, **Vibrant Amethyst**, **Soft Lavender Lilac**, and **Bright Aqua Mint**).
 
-- **Live Deployed App:** `[Paste your Vercel / Netlify / GitHub Pages URL here]`
+- **Live Deployed App:** `https://final-project-todo-app.vercel.app/`
 - **Course:** INF 651 001 — Front-End Web Development
 - **Team Members:** Member 1 (State, Persistence & Smart Views), Member 2 (Routing, Lists & Modals), Member 3 (UI/UX, Custom Palette, Settings & Deployment)
 
